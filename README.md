@@ -112,4 +112,4 @@ This repository is a personal working guide, not the final evaluation repository
 
 ### AI usage
 
-NOT use ,
+NOT use
